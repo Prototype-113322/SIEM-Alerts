@@ -1,3 +1,7 @@
+# Case 01: SOC141 - Phishing URL Detected
+
+---
+
 ## Event Details
 
 - **Event ID:** 86
@@ -7,6 +11,8 @@
 - **Alert Type:** Proxy
 - **Difficulty:** Beginner
 
+---
+
 ## User & Device Information
 
 - **Username:** ellie
@@ -15,17 +21,23 @@
 - **User Agent:**
   `Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.88 Safari/537.36`
 
+---
+
 ## Network Information
 
 - **Destination IP:** 91.189.114.8
 - **Destination Hostname:** mogagrocol.ru
 - **Device Action:** Allowed
 
+---
+
 ## Suspicious URL
 
 `http://mogagrocol.ru/wp-content/plugins/akismet/fv/index.php?email=ellie@letsdefend.io`
 
 ![alt text](image.png)
+
+---
 
 ## Analysis:
 
@@ -39,15 +51,15 @@
 
 ### Collection Data
 
-### Please check alert details for belows.
+Please check alert details for belows.
 
-// Source Address
-// Destination Address
-// User-Agent
+Source Address\
+Destination Address\
+User-Agent
 
 ### Look at the log management:
 
-// We have these info from alert:
+We have these info from alert:
 
 - **Username:** ellie
 - **Hostname:** EmilyComp
@@ -58,8 +70,8 @@ Filter -> Source Address contains: 172.16.17.49, Destination Address contains: 9
 
 ![alt text](image-2.png)
 
-// We get two logs in result
-// Now analyze both logs
+We get two logs in result\
+Now analyze both logs
 
 ### Proxy Log
 
@@ -84,7 +96,7 @@ Filter -> Source Address contains: 172.16.17.49, Destination Address contains: 9
 
 -- VirusTotal = 11/93
 
-## VirusTotal: Threat Intelligence Results
+### VirusTotal: Threat Intelligence Results
 
 | **Security Vendor**     | **Detection / Classification** |
 | ----------------------- | ------------------------------ |
@@ -98,16 +110,17 @@ Filter -> Source Address contains: 172.16.17.49, Destination Address contains: 9
 
 ![alt text](image-3.png)
 
-## Hybrid Analysis
+### Hybrid Analysis
 
-Threat Score = 100/100
+Threat Score = 100/100\
 AV Detection = 1/6
+
 ![alt text](image-4.png)
 
-// Phishing
-// Malicious domain detected
+Phishing\
+Malicious domain detected
 
-## URLhaus Threat Intelligence Report
+### URLhaus Threat Intelligence Report
 
 - **ID:** 3428388
 - **URL:** [http://mogagrocol.ru/wp-content/plugins/akismet/fv/index.php?email=121212@letsdefend.io](http://mogagrocol.ru/wp-content/plugins/akismet/fv/index.php?email=121212@letsdefend.io)
@@ -117,39 +130,39 @@ AV Detection = 1/6
 - **Threat Type:** Malware Download
 - **Source:** URLhaus (abuse.ch)
 
-## CiscoTalos Web Reputation
+### CiscoTalos Web Reputation
 
 -- Web Reputation Untrusted
 -- Threat Category: Malware
 Malicious Sites
 
-## Verdict of URL:
+### Verdict of URL:
 
-// Malicious
+Malicious
 
 ### Has Anyone Accessed IP/URL/Domain?
 
-### Check with Log Management whether there is a device that can access these addresses from devices in the network. Also Find answers to the following questions
+Check with Log Management whether there is a device that can access these addresses from devices in the network. Also Find answers to the following questions
 
-// Raw Log contains: http://mogagrocol.ru
+Raw Log contains: http://mogagrocol.ru
 
 ![alt text](image-7.png)
 
-## Is there any access to URL?
+### Is there any access to URL?
 
 Yes (In log Management)
 
-## When was it accessed?
+### When was it accessed?
 
 2021-03-22 23:23:54 (Proxy Log Timestamp)
 
-## What is the source address?
+### What is the source address?
 
-// 172.16.17.49
+172.16.17.49
 
 ### What is the destination address?
 
-// 91.189.114.8
+91.189.114.8
 
 ### Which user tried to access?
 
@@ -167,12 +180,14 @@ No, the device action was Allowed.
 
 Yes, the proxy log records the HTTP request.
 
-## Contained the Employee Machine
+### Contained the Employee Machine
 
 Done
 
 ![alt text](image-6.png)
 
+---
+
 ## Verdict:
 
-// True Positive
+True Positive

@@ -1,3 +1,7 @@
+# Case 05: SOC170 - Passwd Found in Requested URL - Possible LFI Attack
+
+---
+
 ## Event Details
 
 - **Event ID:** 120
@@ -7,6 +11,8 @@
 - **Alert Type:** Web Attack
 - **Difficulty:** Easy
 
+---
+
 ## Attack Information
 
 - **MITRE ATT&CK:** [T1190](https://attack.mitre.org/techniques/T1190/) – Exploit Public-Facing Application
@@ -14,11 +20,15 @@
 - **HTTP Request Method:** GET
 - **Requested URL:** [https://172.16.17.13/?file=../../../../etc/passwd](https://172.16.17.13/?file=../../../../etc/passwd)
 
+---
+
 ## Network Information
 
 - **Source IP Address:** 106.55.45.162
 - **Destination IP Address:** 172.16.17.13
 - **Hostname:** WebServer1006
+
+---
 
 ## Device Information
 
@@ -27,10 +37,13 @@
 
 ### Alert triggered because of path tranversal vulnerability
 
-### Attacker is trying to extract private information from server ../../../../etc/passwd
+Attacker is trying to extract private information from server ../../../../etc/passwd
 
 ![alt text](image.png)
+
 ![alt text](image-1.png)
+
+---
 
 ## HTTP Request Details
 
@@ -39,64 +52,66 @@
 - **Request Method:** GET
 - **Device Action:** Permitted
 
+---
+
 ## HTTP Response Details
 
 - **HTTP Response Status:** 500 (Internal Server Error)
 - **HTTP Response Size:** 0 bytes
 
-## When did attacker attempt?
+### When did attacker attempt?
 
 2022-03-01 12:10:26
 
-## What is the source ip address of attacker?
+### What is the source ip address of attacker?
 
 106.55.45.162 (Public IP)
 
-## What is the destination ip address of server?
+### What is the destination ip address of server?
 
 172.16.17.13 (Private IP)
 
-## Source Port?
+### Source Port?
 
-// 49028
+49028
 
-## Destination Port?
+### Destination Port?
 
-// 443
+443
 
-## Was attacker request was allowed or blocked?
+### Was attacker request was allowed or blocked?
 
-// Allowed
+Allowed
 
-## What was the status from server?
+### What was the status from server?
 
 500 (Internal Server Error)
 
-## Did attacker make any other request after this?
+### Did attacker make any other request after this?
 
-// No
+No
 
-## Analysis of Attacker IP:
+### Analysis of Attacker IP:
 
-// 106.55.45.162
+106.55.45.162
 
-## Cisco Talos:
+### Cisco Talos:
 
 ![alt text](image-2.png)
 
 - IP Reputation = Neutral
 
-## VirusTotal
+### VirusTotal
 
 ![alt text](image-3.png)
 
 - Detection: 0/92
 
-## AbuseIPdb
+### AbuseIPdb
 
 - Neutral Activity
 
-## IP Address & Network Intelligence
+### IP Address & Network Intelligence
 
 - **Network Range:** 106.52.0.0/14
 - **Autonomous System Number (ASN):** AS45090
@@ -105,14 +120,18 @@
 - **Country:** China (CN)
 - **Continent:** Asia (AS)
 
-# Verdict
+---
+
+## Verdict
 
 - True Positive.
 - Exploitation Status: No successful exploitation was established. The server returned HTTP 500 with an empty response.
 - Attacker didn't attempt other requests.
 - A neutral IP reputation doesn't mean the activity itself is benign.
 
-# Recommended Actions:
+---
+
+## Recommended Actions:
 
 - Review the application's file-handling mechanisms for path traversal vulnerabilities.
 - Monitor the source IP for additional suspicious activity.

@@ -1,3 +1,7 @@
+# Case 03: SOC120 - Phishing Mail Detected - Internal to Internal
+
+---
+
 ## Event Details
 
 - **Event ID:** 52
@@ -7,6 +11,8 @@
 - **Alert Type:** Exchange
 - **Difficulty:** Beginner
 
+---
+
 ## Email Information
 
 - **Email Subject:** Meeting
@@ -14,43 +20,49 @@
 - **Recipient Address:** susie@letsdefend.io
 - **SMTP Address:** 172.16.20.3
 
+---
+
 ## Security Information
 
 - **Device Action:** Allowed
 
-# Analysis:
+---
+
+## Analysis:
 
 ![alt text](image.png)
 
-## When was it sent?
+### When was it sent?
 
-// 2021-02-07 06:24:09
+2021-02-07 06:24:09
 
-## What is the email's SMTP address?
+### What is the email's SMTP address?
 
 **SMTP Address:** 172.16.20.3
 
-## What is the sender address?
+### What is the sender address?
 
-// john@letsdefend.io
+john@letsdefend.io
 
-## What is the recipient address?
+### What is the recipient address?
 
-// susie@letsdefend.io
+susie@letsdefend.io
 
-## Is the mail content suspicious?
+### Is the mail content suspicious?
 
-// No
+No
 
-## Are there any attachment?
+### Are there any attachment?
 
-// No
+No
 
 ### Email Body
 
-// Hi Susie, Can we arrange a meeting today if you are available?
+Hi Susie, Can we arrange a meeting today if you are available?
 
 ![alt text](image-1.png)
+
+---
 
 ## Verdict:
 

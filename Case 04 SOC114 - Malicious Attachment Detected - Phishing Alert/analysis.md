@@ -1,3 +1,7 @@
+# Case 04: SOC114 - Malicious Attachment Detected - Phishing Alert
+
+---
+
 ## Event Details
 
 - **Event ID:** 45
@@ -7,12 +11,16 @@
 - **Alert Type:** Exchange
 - **Difficulty:** Beginner
 
+---
+
 ## Email Information
 
 - **Email Subject:** Invoice
 - **Sender Address:** accounting@cmail.carleton.ca
 - **Recipient Address:** richard@letsdefend.io
 - **SMTP Address:** 49.234.43.39
+
+---
 
 ## Security Information
 
@@ -21,33 +29,35 @@
 
 ![alt text](image.png)
 
-## When was it sent?
+### When was it sent?
 
 2021-01-31 17:48:30
 
-## What is the email's SMTP address?
+### What is the email's SMTP address?
 
-// 49.234.43.39
+49.234.43.39
 
-## What is the sender address?
+### What is the sender address?
 
-// accounting@cmail.carleton.ca
+accounting@cmail.carleton.ca
 
-## What is the recipient address?
+### What is the recipient address?
 
-// richard@letsdefend.io
+richard@letsdefend.io
 
-## Is the mail content suspicious?
+### Is the mail content suspicious?
 
-// Dear customer, Your invoice for the shopping you have done is attached. Regards.
+Dear customer, Your invoice for the shopping you have done is attached. Regards.
 
 Generic Greeting. No info about what was purchased.
 
-## Are there any attachment?
+### Are there any attachment?
 
 Yes
 
-# Analysis
+---
+
+## Analysis
 
 ### File Analysis:
 
@@ -63,7 +73,7 @@ Yes
 
 - Other files stored inside the file being studied.
 
-// 44e65a641fb970031c5efed324676b5018803e0a768608d3e186152102615795.xlsx
+44e65a641fb970031c5efed324676b5018803e0a768608d3e186152102615795.xlsx
 
 Detection 34/59
 
@@ -75,25 +85,25 @@ MALWARE, EXPLOIT, SPREADER
 
 ### Hybrid Analysis
 
-Threat Score 100/100
-Detection: 9/25
+Threat Score 100/100\
+Detection: 9/25\
 Status: Malicious
 
 ![alt text](image-3.png)
 
 ### URLHaus
 
-// Not Found
+Not Found
 
 ### IP Analysis:
 
-# 49.234.43.39
+### 49.234.43.39
 
 - Cisco Talos: IP Reputation - Poor
 
 ![alt text](image-4.png)
 
-## Abuse IP
+### Abuse IP
 
 Status: Neutral Activity
 
@@ -104,9 +114,13 @@ Status: Neutral Activity
 - **Country:** China
 - **City:** Shanghai, Shanghai
 
-### Verdict:
+---
+
+## Verdict:
 
 - The investigation confirms that the email contains a malicious attachment. Multiple security intelligence sources identified malicious indicators associated with the attachment and its embedded files.
+
+---
 
 ## Recommended Remediation Actions
 
